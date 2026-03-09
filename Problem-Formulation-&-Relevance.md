@@ -1,6 +1,3 @@
-Here is our epic AI generated class logo:
-<img width="1024" height="1024" alt="Course Logo" src="https://github.com/user-attachments/assets/5ddd89bc-19d8-4985-b5b4-45fa662517fb" />
-
 INITIAL TITLE/ABSTRACT:
 
 Title: Divergence Cleaning For Global Heliosphere Simulations: GLM-MHD (Generalized Lagrange Multiplier) Formulation.

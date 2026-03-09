@@ -1,4 +1,5 @@
 ## **Project Title**: 
+
 Dedner Magnetic Divergence Cleaning for Global MHD Heliosphere Simulations
 
 ## **Abstract**: 

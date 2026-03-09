@@ -1,4 +1,4 @@
-### Dedner Magnetic Divergence Cleaning for Global MHD Heliosphere Simulations
+# Dedner Magnetic Divergence Cleaning for Global MHD Heliosphere Simulations
 
 ## **Abstract**: 
 One of the most fundamental equations in electromagnetism, the zero divergence of magnetic fields, has many important physical implications for magnetic structure and forces, ensuring the absence of magnetic monopoles. Throughout the universe, including plasmas, this condition for magnetic fields is always met. However, truncation errors from numerical approximation and discretization of space can result in non-zero divergence. Maintaining the zero divergence condition for magnetic fields is essential to ensuring physically accurate magnetic topologies, forces, and evolution in plasma simulations. 

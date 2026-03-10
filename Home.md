@@ -1,4 +1,4 @@
-# Dedner Magnetic Divergence Cleaning for Global MHD Heliosphere Simulations
+## Dedner Magnetic Divergence Cleaning for Global MHD Heliosphere Simulations
 
 Final project for Dartmouth Phys 118 computational plasma dynamics course.
 

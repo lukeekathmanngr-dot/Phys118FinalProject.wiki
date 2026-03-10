@@ -7,4 +7,7 @@ In the MHD plasma regime, different methods can be used to control the magnetic 
 
 Divergence cleaning methods do not prevent magnetic divergence from accumulating but instead act to quickly mitigate these errors after they occur. The Generalized Lagrange Multiplier MHD formulation introduces an additional scalar field (Lagrange multiplier) which couples the magnetic divergence constraint to the induction equation. The Dedner cleaning method evolves the scalar field using a hyperbolic and parabolic term, allowing divergence errors to be damped and transported from the simulation domain. Using Athena++, a popular astrophysical MHD code package, we will show inaccuracies that can result from non-zero initial magnetic divergence in a constrained transport scheme, along with improvements that arise when implementing Dedner cleaning in the context of global heliosphere simulations. Specifically, different values for the hyperbolic and parabolic coefficients are tested to find the most physically accurate configuration.
 
-<img width="1024" height="1024" alt="Course Logo" src="https://github.com/user-attachments/assets/67e3891c-c51c-48ef-bd46-e0cea3f69cbe" />
+<img width="512" height="512" alt="Course Logo" src="https://github.com/user-attachments/assets/67e3891c-c51c-48ef-bd46-e0cea3f69cbe" />
+
+## **Dartmouth Heliosphere and Astrosphere Group** 
+If you are interested in our research, our group site can be found here: [[text](url)](https://heliosphere.host.dartmouth.edu/)

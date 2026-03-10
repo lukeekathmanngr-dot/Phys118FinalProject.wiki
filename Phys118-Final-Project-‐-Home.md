@@ -11,3 +11,12 @@ Divergence cleaning methods do not prevent magnetic divergence from accumulating
 
 ## **Dartmouth Heliosphere and Astrosphere Group** 
 If you are interested in our research, our group site can be found here: https://heliosphere.host.dartmouth.edu/
+
+Here is a recent simulation highlight from our work in progress magnetized heliosphere simulation (charge exchange not yet included)
+Without interstellar magnetic field:
+<img width="2500" height="1710" alt="T" src="https://github.com/user-attachments/assets/e83b1323-f4c1-4b3f-838a-8b264851d001" />
+With interstellar magnetic field:
+<img width="2500" height="1710" alt="TISMB" src="https://github.com/user-attachments/assets/b42b9661-227d-4d62-9804-753c348dc435" />
+
+
+

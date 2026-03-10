@@ -10,4 +10,4 @@ Divergence cleaning methods do not prevent magnetic divergence from accumulating
 <img width="512" height="512" alt="Course Logo" src="https://github.com/user-attachments/assets/67e3891c-c51c-48ef-bd46-e0cea3f69cbe" />
 
 ## **Dartmouth Heliosphere and Astrosphere Group** 
-If you are interested in our research, our group site can be found here: [[text](url)](https://heliosphere.host.dartmouth.edu/)
+If you are interested in our research, our group site can be found here: [(url)]https://heliosphere.host.dartmouth.edu/

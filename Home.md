@@ -1,6 +1,6 @@
 # Dedner Magnetic Divergence Cleaning for Global MHD Heliosphere Simulations
 
-Final project for Dartmouth Phys118 computational plasma dynamics course.
+Final project for Dartmouth Phys 118 computational plasma dynamics course.
 
 ## **Abstract** 
 Throughout the universe, including in plasmas, magnetic fields always fundamentally obey Maxwell's zero divergence condition. However, in plasma simulations, errors from truncation and discretization of space can result in non-zero magnetic divergence. Maintaining the zero magnetic divergence condition is essential to ensure physically accurate magnetic topologies, forces, and evolution in plasma simulations. 

@@ -6,4 +6,10 @@ As the magnetized solar wind streams mostly radially away from the sun, it remai
 
 Global heliosphere simulations seek to resolve the large scale interaction of this magnetized solar wind and the surrounding partially ionized interstellar medium. The questions these simulations typically seek to answer include:
 
-1. what is the large scale structure of the heliosphere?
+1. What is the large scale structure/shape of the heliosphere? What instabilities can form that affect the long term structure of the heliosphere?
+
+2. Where do boundary regions of the heliosphere, including the termination shock and heliopause, occur?
+
+3. What is the best way to couple plasma and neutral gas dynamics?
+
+among many more.

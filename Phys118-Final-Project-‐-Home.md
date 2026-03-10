@@ -13,10 +13,10 @@ If you are interested in our research, our group site can be found here, headed 
 Here is a recent simulation highlight from our work in progress magnetized heliosphere simulation (charge exchange not yet included).
 
 Without interstellar magnetic field:
-<div style="background:#fff; display:inline-block; padding:10px;">
+<div style="background:#fff; width:100%; padding:10px; box-sizing:border-box;">
   <img alt="T"
        src="https://github.com/user-attachments/assets/e83b1323-f4c1-4b3f-838a-8b264851d001"
-       style="max-width:100%; height:auto;">
+       style="display:block; margin:0 auto; max-width:100%; height:auto;">
 </div>
 
 With interstellar magnetic field:

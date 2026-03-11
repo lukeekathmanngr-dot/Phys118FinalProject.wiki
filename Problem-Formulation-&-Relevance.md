@@ -1,6 +1,6 @@
 ## Global Heliosphere Simulations - An Overview
 
-> **The heliosphere is typically defined as the region of magnetized plasma carved out of the interstellar medium by the solar wind, creating a "shield" from the harsh, high energy interstellar environment.**
+> The heliosphere is typically defined as the region of magnetized plasma carved out of the interstellar medium by the solar wind, creating a "shield" from the harsh, high energy interstellar environment.
 <img width="685" height="477" alt="image" src="https://github.com/user-attachments/assets/7d309965-58bb-45f9-bbce-5e73f0df7361" />
 
 

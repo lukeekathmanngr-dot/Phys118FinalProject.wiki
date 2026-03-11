@@ -2,7 +2,6 @@
 
 > The heliosphere is typically defined as the region of magnetized plasma carved out of the interstellar medium by the solar wind, creating a "shield" from the harsh, high energy interstellar environment.
 ![image](https://github.com/user-attachments/assets/ca3c2cb1-6b7b-4d14-916b-7e41ce0210d9)
-
 <div style="text-align: center;">
   <sub>[Source](https://github.com/user-attachments/assets/ca3c2cb1-6b7b-4d14-916b-7e41ce0210d9)</sub>
 </div>

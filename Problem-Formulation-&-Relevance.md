@@ -1,7 +1,7 @@
 ## Global Heliosphere Simulations - An Overview
 
 > The heliosphere is typically defined as the region of magnetized plasma carved out of the interstellar medium by the solar wind, creating a "shield" from the harsh, high energy interstellar environment.
-<img width="685" height="477" alt="image" src="https://github.com/user-attachments/assets/7d309965-58bb-45f9-bbce-5e73f0df7361" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ca3c2cb1-6b7b-4d14-916b-7e41ce0210d9" />
 
 
 In the heart of our solar system, the Sun constantly ejects large amounts of magnetized plasma from its surface into space. Plasma is carried from the solar surface into the solar Corona (atmosphere) largely through extreme magnetic activity. Particles are heated so efficiently in the corona that they obtain enough thermal energy to escape solar gravity, forming the **solar wind**. In fact, the Solar photosphere, the Sun's "visible" surface layer, is typically near ~5800K, while the solar Corona is typically in excess of 1 million K. The mechanisms for generating this large thermal gradient are complex and debated, forming another entirely different research field in heliophysics. However, the specifics of these mechanisms do not matter in the context of global heliosphere simulations where the inner radial boundary is typically > 1 AU, far after the solar wind has been accelerated and heated in the corona.

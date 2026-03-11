@@ -16,7 +16,9 @@ As the magnetized solar wind streams mostly radially away from the sun, it remai
 
 > Global heliosphere simulations seek to resolve the large scale interaction of the magnetized solar wind and the surrounding partially ionized interstellar medium. 
 
-The main coupling mechanism between plasma and the neutral gas is charge exchange, where an inflowing interstellar neutral collides with a solar wind proton, effectively allowing the proton to "steal" the neutral atom's electron. Additionally, the This creates thermally distinct populations of particles, and since the solar wind is essentially collisionless, the particle populations remain out of thermal equilibrium. FINISH HERE  The questions these simulations typically seek to answer include:
+The main coupling mechanism between plasma and the neutral gas is **charge exchange**, where an inflowing interstellar neutral collides with a solar wind proton, effectively allowing the proton to "steal" the neutral atom's electron. This turns the solar wind ion into an *energetic neutral atom (ENA)* while the previously neutral interstellar atom becomes positively charged and "picked up" by the solar wind magnetic field, creating a new population of ions known as **pickup ions** which heat the solar wind. 
+
+This creates thermally distinct populations of particles, and since the solar wind is essentially collisionless, the particle populations remain out of thermal equilibrium. FINISH HERE  The questions these simulations typically seek to answer include:
 
 1. What is the large scale structure/shape of the heliosphere? What instabilities can form that affect the long term structure of the heliosphere?
 

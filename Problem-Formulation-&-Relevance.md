@@ -18,7 +18,7 @@ As the magnetized solar wind streams mostly radially away from the sun, it remai
 
 The main coupling mechanism between plasma and the neutral gas is **charge exchange**, where an inflowing interstellar neutral collides with a solar wind proton, effectively allowing the proton to "steal" the neutral atom's electron. This turns the solar wind ion into an **energetic neutral atom (ENA)** while the previously neutral interstellar atom becomes positively charged and "picked up" by the solar wind magnetic field, creating a new population of ions known as **pickup ions** which heat the solar wind. 
 
-Interstellar neutral atoms constantly stream into the heliosphere from the ISM, penetrating the heliopause as these particles feel no electric/magnetic forces. These neutrals can undergo charge exchange with solar wind protons in several distinct thermodynamic regions: the pre-shocked solar wind interior to the termination shock, in the heliosheath/heliotail after the termination shock and its associated heating, etc. This creates three thermodynamically distinct populations of heliospheric neutral atoms that reflect the conditions they originated from: the interstellar neutrals, ENA's interior to the termination shock, and ENA's in the heliosheath/heliotail. Since the solar wind is essentially collisionless, all of these distinct particle populations do not equilibrate thermally, creating a challenging, non-equilibrium, large scale plasma problem!
+Interstellar neutral atoms constantly stream into the heliosphere from the ISM, penetrating the heliopause as these particles feel no electric/magnetic forces. These neutrals can undergo charge exchange with solar wind protons in two distinct thermodynamic regions: the pre-shocked solar wind interior to the termination shock or the heliosheath/heliotail after the termination shock and its associated heating. This creates three thermodynamically distinct populations of heliospheric neutral atoms that reflect the conditions they originated from: the interstellar neutrals, ENA's interior to the termination shock, and ENA's in the heliosheath/heliotail. Since the solar wind is essentially collisionless, all of these distinct particle populations do not equilibrate thermally, creating a challenging, non-equilibrium, large scale plasma problem!
 
 
 ***
@@ -32,4 +32,8 @@ Common questions global heliosphere simulations seek to answer include:
 
 3. What is the best way to couple plasma and neutral gas dynamics?
 
-among many more. Understanding the large scale structure of the heliosphere and its interaction with the interstellar medium 
+among many more. Understanding the large scale structure of the heliosphere and its interaction with the interstellar medium is important for multiple reasons. First, it allows us to better understand and predict the environment of the far reaches of our solar system, crucial for future space missions intended on traversing near or out of the boundaries heliosphere. Second, it allows us to understand more about other stars and their associated astrospheres. Lastly, it enables us to study our "place in space" and how the heliosphere responds to different interstellar conditions, useful for studying both the past and future conditions of our solar system!
+
+***
+
+## Divergence Cleaning In Magnetohydrodynamic (MHD) Simulations

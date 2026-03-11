@@ -1,6 +1,6 @@
 ## Global Heliosphere Simulations - An Overview
 
-> The heliosphere is typically defined as the region of magnetized plasma carved out of the interstellar medium by the solar wind, creating a "shield" from the harsh, high energy interstellar environment.
+> The heliosphere is typically defined as the region of magnetized plasma carved out of the interstellar medium by the solar wind, creating a "shield" from the harsh, high energy interstellar environment. The heliosphere consists of distinct regions separated by distinct boundaries: inner heliosphere -> termination shock (shock where the solar wind becomes subsonic) -> heliosheath/heliotail (the "nose" and "tail" of the heliosphere located after the termination shock) -> heliopause (tangential discontinuity separating the solar wind and interstellar medium).   
 <div style="text-align: center;">
   <img width="1280" alt="image" src="https://upload.wikimedia.org/wikipedia/commons/4/43/PIA22835-VoyagerProgram%26Heliosphere-Chart-20181210.png" />
   <p style="margin-top: -1px;"><sub>https://upload.wikimedia.org/wikipedia/commons/4/43/PIA22835-VoyagerProgram%26Heliosphere-Chart-20181210.png</sub></p>
@@ -16,7 +16,9 @@ As the magnetized solar wind streams mostly radially away from the sun, it remai
 
 > Global heliosphere simulations seek to resolve the large scale interaction of the magnetized solar wind and the surrounding partially ionized interstellar medium. 
 
-The main coupling mechanism between plasma and the neutral gas is **charge exchange**, where an inflowing interstellar neutral collides with a solar wind proton, effectively allowing the proton to "steal" the neutral atom's electron. This turns the solar wind ion into an *energetic neutral atom (ENA)* while the previously neutral interstellar atom becomes positively charged and "picked up" by the solar wind magnetic field, creating a new population of ions known as **pickup ions** which heat the solar wind. 
+The main coupling mechanism between plasma and the neutral gas is **charge exchange**, where an inflowing interstellar neutral collides with a solar wind proton, effectively allowing the proton to "steal" the neutral atom's electron. This turns the solar wind ion into an **energetic neutral atom (ENA)** while the previously neutral interstellar atom becomes positively charged and "picked up" by the solar wind magnetic field, creating a new population of ions known as **pickup ions** which heat the solar wind. 
+
+Interstellar neutral atoms constantly stream into the heliosphere from the ISM, and can penetrate 
 
 This creates thermally distinct populations of particles, and since the solar wind is essentially collisionless, the particle populations remain out of thermal equilibrium. FINISH HERE  The questions these simulations typically seek to answer include:
 

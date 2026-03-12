@@ -43,7 +43,7 @@ The ideal MHD equations, which assume a perfectly conducting fluid and neglects 
   <img width="568" alt="image" src="https://github.com/user-attachments/assets/b299dd72-1008-4d03-bb89-f5c3242050b5" />
   <p style="margin-top: -1px;"><sub>https://princetonuniversity.github.io/Athena-Cversion/AthenaEqns.html</sub></p>
 </div>
-representing mass, momentum, and energy conservation, along with the ideal induction equation for the evolution of the magnetic field, P* representing the total pressure, and E representing the total energy density. **Note an additional constraint with the magnetic field must be satisfied, $\nabla \cdot B = 0$, to ensure physically admissible magnetic field configurations**. 
+representing mass, momentum, and energy conservation, along with the ideal induction equation for the evolution of the magnetic field, P* representing the total pressure, and E representing the total energy density. **Note an additional constraint with the magnetic field must be satisfied, $\nabla\cdotB=0$, to ensure physically admissible magnetic field configurations**. 
 
 
 MHD is typically derived assuming certain ordering limits, and often assumes the plasma is collisional - the collisional timescale is less than the system timescale. This ensures the plasma thermally equilibrates, acting as a collective, isotropic conducting fluid described by density, velocity, pressure, and magnetic field rather than a large collection of particles. While the solar wind is mostly collisionless, especially past 20 AU, MHD can still be used by allowing for anisotropic pressure () and adopting a generalized Ohm's law which relates the 

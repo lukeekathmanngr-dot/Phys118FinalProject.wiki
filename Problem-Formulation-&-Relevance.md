@@ -34,7 +34,7 @@ Common questions global heliosphere simulations seek to answer include:
 
 among many more. Understanding the large scale structure of the heliosphere and its interaction with the interstellar medium is important for multiple reasons. First, it allows us to better understand and predict the environment of the far reaches of our solar system, crucial for future space missions intended on traversing near or out of the boundaries heliosphere. Second, it allows us to understand more about other stars and their associated astrospheres. Lastly, it enables us to study our "place in space" and how the heliosphere responds to different interstellar conditions, useful for studying both the past and future conditions of our solar system!
 
-## Magnetohydrodynamic (MHD) - A (Very Quick) Overview
+## Magnetohydrodynamics (MHD) - A (Very Quick) Overview
 
 > MHD is a reduced plasma model derived from kinetic theory that is typically valid for low frequency, long wavelength phenomena where the system size is much greater than relevant characteristic plasma length scales ($L >> \lambda_D, r_{Li}$ (ion Larmor radius), $r_{Le}$ (electron Larmor radius), $d_{0}$ (plasma skin depth), etc) and time scales ($T >> \omega_{ci}, \omega_{ce}, \omega_{pe}, \omega_{pi}$, etc). It treats the plasma as a single, conducting fluid which interacts self-consistently with magnetic fields, combining the Euler equations of fluid flow with Maxwell's equations of electromagnetism.
 
@@ -66,4 +66,12 @@ Dedner cleaning instead acts to damp/transport divergence errors away from the d
   <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
 </div>
 
-where D is a linear differential operator. This scalar field is essentially used to "indirectly" control the magnetic divergence. The evolution equation for $\psi$ can be quite general (the evolution equation of the divergence of B and $\psi$ end up being the same for any linear differential operator acting on $\psi$). The derivation of this modified MHD system of equations can be found here: https://www.sciencedirect.com/science/article/pii/S002199910196961X. The final system of equations after adding the new scalar field are:
+where D is a linear differential operator. This scalar field is essentially used to "indirectly" control the magnetic divergence. The evolution equation for $\psi$ can be quite general (the evolution equation for the divergence of B and $\psi$ end up being the same form for ANY D). When D=0, then $\psi$ is just a Lagrange multiplier. Dedner et al. were the first to suggest D as a sum of hyperbolic and parabolic terms, allowing errors in the divergence of B to be transported and damped. The full derivation of this modified MHD system of equations can be found here: https://www.sciencedirect.com/science/article/pii/S002199910196961X. The final system of equations after adding the new scalar field are:
+
+<div style="text-align: center;">
+  <img width="330" alt="image" src="https://github.com/user-attachments/assets/c5cf457b-d92e-486d-87e1-2be0b2168b06" />
+  <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
+</div>
+
+
+

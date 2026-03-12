@@ -34,7 +34,7 @@ Common questions global heliosphere simulations seek to answer include:
 
 among many more. Understanding the large scale structure of the heliosphere and its interaction with the interstellar medium is important for multiple reasons. First, it allows us to better understand and predict the environment of the far reaches of our solar system, crucial for future space missions intended on traversing near or out of the boundaries heliosphere. Second, it allows us to understand more about other stars and their associated astrospheres. Lastly, it enables us to study our "place in space" and how the heliosphere responds to different interstellar conditions, useful for studying both the past and future conditions of our solar system!
 
-## Magnetic Divergence Cleaning In Magnetohydrodynamic (MHD) Simulations
+## Magnetohydrodynamic (MHD) - A (Very Quick) Overview
 
 > MHD is a reduced plasma model derived from kinetic theory that is typically valid for low frequency, long wavelength phenomena where the system size is much greater than relevant characteristic plasma length scales ($L >> \lambda_D, r_{Li}$ (ion Larmor radius), $r_{Le}$ (electron Larmor radius), $d_{0}$ (plasma skin depth), etc) and time scales ($T >> \omega_{ci}, \omega_{ce}, \omega_{pe}, \omega_{pi}$, etc). It treats the plasma as a single, conducting fluid which interacts self-consistently with magnetic fields, combining the Euler equations of fluid flow with Maxwell's equations of electromagnetism.
 
@@ -52,6 +52,8 @@ representing mass, momentum, and energy conservation, along with the ideal induc
 
 
 MHD is typically derived assuming certain ordering limits, and often assumes the plasma is collisional: the collisional timescale is much less than the system timescale. This ensures the plasma thermally equilibrates, acting as a collective, isotropic conducting fluid described by density, velocity, pressure, and magnetic field rather than a large collection of particles. While the solar wind is mostly collisionless, especially past 20 AU, MHD can still be used by allowing for anisotropic pressure distributions (parallel vs. perpendicular to the magnetic field lines) and adopting a generalized Ohm's law which relates the plasma current density to the electric field, resistivity, electron inertia, etc, breaking the perfectly conducting assumption. 
+
+## Dedner Cleaning For MHD Simulations
 
 
 

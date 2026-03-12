@@ -66,12 +66,16 @@ Dedner cleaning instead acts to damp/transport divergence errors away from the d
   <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
 </div>
 
-where D is a linear differential operator. This scalar field is essentially used to "indirectly" control the magnetic divergence. The evolution equation for $\psi$ can be quite general (the evolution equation for the divergence of B and $\psi$ end up being the same form for ANY D). When D=0, then $\psi$ is just a Lagrange multiplier. Dedner et al. were the first to suggest D as a sum of hyperbolic and parabolic terms, allowing errors in the divergence of B to be transported and damped. The full derivation of this modified MHD system of equations can be found here: https://www.sciencedirect.com/science/article/pii/S002199910196961X. The final system of equations after adding the new scalar field $/psi$ are:
+where D is a linear differential operator. This scalar field is essentially used to "indirectly" control the magnetic divergence. The evolution equation for $\psi$ can be quite general (the evolution equation for the divergence of B and $\psi$ end up being the same form for ANY D). When D=0, then $\psi$ is just a Lagrange multiplier. Dedner et al. were the first to suggest D as a sum of hyperbolic and parabolic terms, allowing errors in the divergence of B to be transported and damped. The full derivation of this modified MHD system of equations can be found here: https://www.sciencedirect.com/science/article/pii/S002199910196961X. The final system of equations after adding the new scalar field $\psi$ are
 
 <div style="text-align: center;">
   <img width="500" alt="image" src="https://github.com/user-attachments/assets/c5cf457b-d92e-486d-87e1-2be0b2168b06" />
   <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
 </div>
+
+This modified form of the MHD equations are still physically consistent with mass, momentum, and energy conservation (with new source terms appearing in the momentum and energy equations). Thus, they allow for more physically accurate solutions when simulating the MHD simulations by damping (parabolic correction) and transporting (parabolic wave correction) divergence errors from the simulation domain.
+
+## Importance for Global Heliosphere Simulations
 
 
 

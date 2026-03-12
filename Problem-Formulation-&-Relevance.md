@@ -41,7 +41,7 @@ among many more. Understanding the large scale structure of the heliosphere and 
 The ideal MHD equations, which assume a perfectly conducting fluid and neglects higher order kinetic effects (viscosity, heat conduction, etc), can be expressed in conservative form as a hyperbolic set of partial differential equations
 
 <div style="text-align: center;">
-  <img width="568" alt="image" src="https://github.com/user-attachments/assets/b299dd72-1008-4d03-bb89-f5c3242050b5" />
+  <img width="325" alt="image" src="https://github.com/user-attachments/assets/b299dd72-1008-4d03-bb89-f5c3242050b5" />
   <p style="margin-top: -1px;"><sub>https://princetonuniversity.github.io/Athena-Cversion/AthenaEqns.html</sub></p>
 </div>
 

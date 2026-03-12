@@ -69,9 +69,9 @@ Dedner cleaning instead acts to damp/transport divergence errors away from the d
 where D is a linear differential operator. This scalar field is essentially used to "indirectly" control the magnetic divergence. The evolution equation for $\psi$ can be quite general (the evolution equation for the divergence of B and $\psi$ end up being the same form for ANY D). When D=0, then $\psi$ is just a Lagrange multiplier. Dedner et al. were the first to suggest D as a sum of hyperbolic and parabolic terms, allowing errors in the divergence of B to be transported and damped. The full derivation of this modified MHD system of equations can be found here: https://www.sciencedirect.com/science/article/pii/S002199910196961X. The new constrained GLM-MHD system of equations after adding the new scalar field $\psi$ do not affect the mass, momentum, or energy equations, but modify the induction equation and the divergence constraint:  
 
 <div style="text-align: center;">
-  <img width="330" alt="image" src="https://github.com/user-attachments/assets/836df1a9-58e8-4315-ad42-0c4b103246a2" />
-  <img width="330" alt="image" src="https://github.com/user-attachments/assets/37bd248b-b0e0-4179-b4fd-996112b06513" />
-  <img width="330" alt="image" src="https://github.com/user-attachments/assets/0d1bd13d-f819-46d2-98d9-8f38d96fb1f1" />
+  <img width="350" alt="image" src="https://github.com/user-attachments/assets/836df1a9-58e8-4315-ad42-0c4b103246a2" />
+  <img width="350" alt="image" src="https://github.com/user-attachments/assets/37bd248b-b0e0-4179-b4fd-996112b06513" />
+  <img width="350" alt="image" src="https://github.com/user-attachments/assets/0d1bd13d-f819-46d2-98d9-8f38d96fb1f1" />
    <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
 </div>
 

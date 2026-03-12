@@ -55,5 +55,7 @@ MHD is typically derived assuming certain ordering limits, and often assumes the
 
 ## Dedner Cleaning For MHD Simulations
 
+When carrying out computer simulations of the MHD equations, the fundamental equations must be discretized, turning them into recursive algebraic equations which can be solved. Many problems can arise due to this discretization, with one of the most important being the zero divergence of B condition. When approximated on a grid, magnetic fields can experience roundoff and discretization errors, which can lead to the zero divergence constraint being easily broken without careful consideration. Many methods have been theorized to control the magnetic divergence during a simulation, with constrained transport (CT) and Dednder cleaning being among the most popular. 
 
+Constrained transport stores the magnetic field on cell edges as opposed to the cell centered hydrodynamic variables, using Faraday's law and Stokes' theorem to evolve the magnetic field. It does so by computing edge centered electric fields (using generalized Ohm's law to find E) and computing $\frac{\partial B}{\partial t} = - \nable x E$ directly. 
 

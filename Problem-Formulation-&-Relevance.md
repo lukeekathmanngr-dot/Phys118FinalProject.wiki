@@ -40,12 +40,11 @@ among many more. Understanding the large scale structure of the heliosphere and 
 
 The ideal MHD equations, which assume a perfectly conducting fluid and neglects higher order kinetic effects (viscosity, heat conduction, etc), can be expressed in the conservative form:
 <div style="text-align: center;">
-  <img width="568" alt="image" src="https://github.com/user-attachments/assets/a5641615-1f08-4b5a-aee0-3c18add25db5" />
+  <img width="568" alt="image" src="https://github.com/user-attachments/assets/b299dd72-1008-4d03-bb89-f5c3242050b5" />
   <p style="margin-top: -1px;"><sub>https://princetonuniversity.github.io/Athena-Cversion/AthenaEqns.html</sub></p>
 </div>
 
 MHD is typically derived assuming certain ordering limits, and often assumes the plasma is collisional - the collisional timescale is less than the system timescale. This ensures the plasma thermally equilibrates, acting as a collective, isotropic conducting fluid described by density, velocity, pressure, and magnetic field rather than a large collection of particles. While the solar wind is mostly collisionless, especially past 20 AU, MHD can still be used by allowing for anisotropic pressure () and adopting a generalized Ohm's law which relates the 
-
 
 
 

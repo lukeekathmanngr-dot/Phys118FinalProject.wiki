@@ -44,7 +44,7 @@ We configure Athena++ with the following settings:
 
 * Second order Van Leer predictor corrector time integrator
 
-The HLLD Riemann solver is often the most balanced and robust for MHD simulations, with acceptable dissipation near discontinuities. The reconstruction and time integrator methods used are standard in the Athena++ framework and used here for their balance of speed and robustness. 
+The HLLD Riemann solver is often the most balanced and robust for MHD simulations, with acceptable dissipation near discontinuities. The reconstruction and time integrator methods used are standard in the Athena++ framework. While higher order reconstruction and time integration methods could be beneficial, we stick with the Athena++ defaults for their balance of speed and robustness.
 
 ## Normalization
 

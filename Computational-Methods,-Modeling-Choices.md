@@ -6,7 +6,7 @@
 
 * Additionally, we will keep the interstellar medium unmagnetized and only magnetize the solar wind for simplicity.
 
-> Our problem seeks to set an inner spherical boundary with solar wind conditions, a flat outer boundary with interstellar medium plasma conditions, and observe the interaction of the two different plasma states. We desire to observe and test different values for Dedner cleaning parameters $C_h$ (hyperbolic cleaning speed) and $C_p$ (parabolic cleaning speed) to see their effects on maintaining a physically accurate solution for the magnetic field.
+> Our problem seeks to set an inner spherical boundary with solar wind conditions, an outer boundary with interstellar medium plasma conditions, and observe the interaction of the two different plasma states. We desire to observe and test different values for Dedner cleaning parameters $C_h$ (hyperbolic cleaning speed) and $C_p$ (parabolic cleaning speed) to see their effects on maintaining a physically accurate solution for the magnetic field. We neglect neutral atom-plasma interaction through charge exchange and keep the ISM unmagnetized as simplifications to test the Dedner cleaning implementation
 
 ## Assumptions, Moment Closure
 
@@ -31,6 +31,20 @@
 > We use a Godunov type finite-volume solver for strong shock capturing, exact conservation, and ease of use of mesh refinement techniques.
 
 ## Code Package, Riemann Solver, Reconstruction, etc.
+
+* We choose to use Athena++, a modern, Godunov type, finite volume astrophysical magnetohydrodynamic code with robust coordinate systems, mesh refinement, customization, etc. Note that Athena++ uses constrained transport to keep the magnetic field divergence free and does NOT have a built in implementation for divergence cleaning. Thus, we must implement a new scalar variable $/psi$ to the code and update it after every magnetic update using the previously described evolution equation. This can be simply done with little code modification by treating the update of $/psi$ as a source term as it does NOT need to be updated using Godunov fluxes. We must also modify the induction equation since $/psi$ is coupled to it, as previously shown.
+
+We configure Athena++ with the following settings:
+
+* adiabatic ideal gas equation of state
+
+* An HLLD Riemann solver
+
+* Second order PLM reconstruction at cell interfaces
+
+* Second order Van Leer predictor corrector time integrator
+
+These settings are default in Athena++ and typically used due to their speed and robustness. 
 
 ## Normalization
 

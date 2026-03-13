@@ -36,15 +36,15 @@
 
 We configure Athena++ with the following settings:
 
-* adiabatic ideal gas equation of state
+* Adiabatic ideal gas equation of state 
 
-* An HLLD Riemann solver
+* HLLD Riemann solver
 
 * Second order PLM reconstruction at cell interfaces
 
 * Second order Van Leer predictor corrector time integrator
 
-These settings are default in Athena++ and typically used due to their speed and robustness. 
+The HLLD Riemann solver is often the most balanced and robust for MHD simulations, with acceptable dissipation near discontinuities. The reconstruction and time integrator methods used are standard in the Athena++ framework and used here for their balance of speed and robustness. 
 
 ## Normalization
 

@@ -1,5 +1,7 @@
 ## Plasma Model
 
+## Assumptions, Moment Closure
+
 ## Coordinate System
 
 ## Discretization

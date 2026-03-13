@@ -48,8 +48,8 @@ The HLLD Riemann solver is often the most balanced and robust for MHD simulation
 
 ## Normalization
 
-* All simulated quantities, including density, velocity, pressure, and magnetic fields are normalized to allow the simulation to run without a mix of very large and small quantities. For example, distances would be extremely large in SI units (thousands of AU) while pressure in SI units would be extremely small. 
+* All simulated quantities, including density, velocity, pressure, and magnetic fields are normalized to allow the simulation to run without a mix of very large and small quantities. For example, distances would be extremely large in SI units (thousands of AU) while pressure in SI units would be extremely small. By substituting dimensionless forms of variables multiplied by a scale factor (ex. $v = \hat{v}v_0, with v_0 being a scale factor) into the MHD equations and accounting for these factors in gradients and time derivatives, one can derive a rescaled dimensionless form of the MHD equations
 
-* The first choices made are $x_0=1AU=1.496e11m.
+> The first normalization choices made are $x_0=1AU=1.496e11$ m, $v_0=x_0\t_0=52.483$ m/s, and $\rho_0=8.3681e-27=5m_p$ kg/cm^3. The velocity normalization is from an estimation of the sound speed of the solar wind at 1AU, and the mass density normalization from the mass density of the solar wind at 1AU. The pressure and magnetic field normalizations are $P_0 = 2.3e-11 N/m^2 and $b_0 = 5.38e-9 T. These are derived from conditions the normalized pressure and magnetic field must satisfy to ensure the dimensionless form of the equations work, specifically $P_0 = \rho_0v_0^2$ and $b_0 = $\sqrt{\mu_0P_0}. 
 
 ## Boundary Conditions

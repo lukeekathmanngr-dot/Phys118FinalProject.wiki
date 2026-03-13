@@ -6,7 +6,7 @@
 
 * Additionally, we will keep the interstellar medium unmagnetized and only magnetize the solar wind for simplicity.
 
-* Our problem seeks to set an inner spherical boundary with solar wind conditions, a flat outer boundary with interstellar medium plasma conditions, and observe the interaction of the two different plasma states. We desire to observe and test different values for Dedner cleaning parameters $C_h$ (hyperbolic cleaning speed) and $C_p$ (parabolic cleaning speed) to see their effects on maintaining a physically accurate solution for the magnetic field.
+> Our problem seeks to set an inner spherical boundary with solar wind conditions, a flat outer boundary with interstellar medium plasma conditions, and observe the interaction of the two different plasma states. We desire to observe and test different values for Dedner cleaning parameters $C_h$ (hyperbolic cleaning speed) and $C_p$ (parabolic cleaning speed) to see their effects on maintaining a physically accurate solution for the magnetic field.
 
 ## Assumptions, Moment Closure
 

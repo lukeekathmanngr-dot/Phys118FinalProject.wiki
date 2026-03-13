@@ -20,13 +20,13 @@
 
 ## Coordinate System
 
-* Due to spherical symmetry in the problem, specifically with spherical mass flux conservation, spherical coordinates seems like the natural option. However, in 3D simulations, spherical coordinate systems have a "singularity" axis near $\theta=0,\pi$ where volume and cells are not well defined ($dV=r^2 sin\theta d\theta d\phi dr$ approaches 0). Thus, we choose to use a cartesian coordinate system to avoid any complications with the singularity axis. 
+* Due to spherical symmetry in the problem, specifically with spherical mass flux conservation, spherical coordinates seems like the natural option. However, in 3D simulations, spherical coordinate systems have a "singularity" axis near $\theta=0,\pi$ where volume and cells are not well defined ($dV=r^2 sin\theta d\theta d\phi dr$ approaches 0). Thus, we choose to use a cartesian coordinate system to avoid any complications with the singularity axis. Cartesian meshes are also easier to setup and more uniform.
 
-> We use a cartesian coordinate system over a spherical coordinate system to avoid the spherical singularity axis.
+> We use a cartesian coordinate system over a spherical coordinate system due to its ease of implementation and to avoid the spherical singularity axis.
 
 ## Discretization
 
-
+* In our problem, since we know the solar wind is accelerated to supersonic speeds, we know two discontinuities will form due to its interaction with the ISM: termination shock (solar wind transitions from super to subsonic, shock) and heliopause (pressure balance between solar wind and ISM, tangential discontinuity). Additionally, a bow shock has the possibility to form on the ISM depending on its initial speed (ISM transitions from super to subsonic, shock). Thus, we need a scheme and discretization with good shock capturing abilities. A **finite volume Godunov type scheme** is a perfect fit as they utilize Riemann solvers to solve a Riemann problem at each cell interface to update the solution. This fundamentally allow discontinuities to form by tracking possible waves in the MHD system. 
 
 ## Code Package, Riemann Solver, Reconstruction, etc.
 

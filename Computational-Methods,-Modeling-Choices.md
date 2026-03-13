@@ -20,7 +20,7 @@
 
 ## Coordinate System
 
-* Due to spherical symmetry in the problem, specifically with spherical mass flux conservation, spherical coordinates seems like the natural option. However, in 3D simulations, spherical coordinate systems have a "singularity" axis near $\theta=0,\pi$ where volume and cells are not well defined (dV=$r^2*sin(\theta)*d\theta*d\phi*dr$) 
+* Due to spherical symmetry in the problem, specifically with spherical mass flux conservation, spherical coordinates seems like the natural option. However, in 3D simulations, spherical coordinate systems have a "singularity" axis near $\theta=0,\pi$ where volume and cells are not well defined (dV=$r^2sin\theta$) 
 
 > We use a cartesian coordinate system over a spherical coordinate system to avoid the spherical singularity axis.
 

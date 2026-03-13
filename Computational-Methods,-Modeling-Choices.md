@@ -4,11 +4,17 @@
 
 * We will model the interaction of the solar wind plasma with the interstellar medium plasma. Note that due to complexity, interstellar neutrals and charge exchange will NOT be included in this model. However, this is justified as we are interested in the behavior/cleaning of the magnetic field, which neutral atoms are NOT affected by.
 
-* Additionally, we will keep the interstellar medium unmagnetized and only magnetize the solar wind for simplicity
+* Additionally, we will keep the interstellar medium unmagnetized and only magnetize the solar wind for simplicity.
 
 * Our problem seeks to set an inner spherical boundary with solar wind conditions, a flat outer boundary with interstellar medium plasma conditions, and observe the interaction of the two different plasma states. We desire to observe and test different values for Dedner cleaning parameters $C_h$ (hyperbolic cleaning speed) and $C_p$ (parabolic cleaning speed) to see their effects on maintaining a physically accurate solution for the magnetic field.
 
 ## Assumptions, Moment Closure
+
+* We assume the magnetic field is frozen to the solar wind plasma, a valid assumption throughout the heliosphere as the conductivity is typically very large. It is this very mechanism that creates the Parker Spiral magnetic field - the solar wind "drags" out magnetic field lines from the sun as it escapes the corona. This allows us to assume infinite conductivity and use the ideal Ohm's law and the ideal induction equation for simplicity!
+
+* A significant problem in plasma fluid theory involves fluid moment closure: each higher order fluid equation (moment of the Vlasov equation) requires information about higher order moments. As is commonly done, we truncate at the second order moment (energy) by assuming the system is adiabatic (no heat transfer/flux), and adopt an ideal gas equation of state: $P=nkT$ where P is pressure, n is number density, k the Boltzmann constant, and T the temperature. 
+
+* Note that the solar wind is mostly a *collisionless plasma*, which often times required special treatment in MHD through pressure anisotropies and the generalized Ohm's law to account for kinetic effects. We have already seen that the frozen-in flux/infinite conductivity is a fair assumption and works well in the solar wind due to its large conductivity. This effectively restricts motion perpendicular to field lines through Larmor gyration
 
 ## Coordinate System
 

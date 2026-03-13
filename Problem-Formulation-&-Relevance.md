@@ -77,5 +77,7 @@ This constrained form of the MHD equations allow for more physically accurate so
 
 ## Importance for Global Heliosphere Simulations
 
+One of the most fundamental goals of global heliosphere simulations is to track the interstellar magnetic field, starting at the sun, through the heliosphere and observe its interaction with the local interstellar magnetic field. Thus, it is extremely important magnetic fields are evolved in a physically consistent manner. 
 
+> Dedner divergence cleaning and the constrained GLM-MHD formulation can help increase physical accuracy in global heliosphere simulations by ensuring the magnetic field remains divergence free and physically accurate. Divergence cleaning is crucial since the Parker Spiral magnetic field (used at the inner radial simulation boundary) is NOT easily defined by a vector potential, meaning the magnetic divergence is not initially zero! Additionally, when inputting time dependent boundary conditions, especially complex data from satellites, it is essentially guaranteed the magnetic field will not be divergence free, thus we need cleaning methods to keep our simulations stable and accurate! 
 

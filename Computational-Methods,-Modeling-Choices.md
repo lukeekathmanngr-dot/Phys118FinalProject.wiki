@@ -48,4 +48,8 @@ The HLLD Riemann solver is often the most balanced and robust for MHD simulation
 
 ## Normalization
 
+* All simulated quantities, including density, velocity, pressure, and magnetic fields are normalized to allow the simulation to run without a mix of very large and small quantities. For example, distances would be extremely large in SI units (thousands of AU) while pressure in SI units would be extremely small. 
+
+* The first choices made are $x_0=1AU=1.496e11m.
+
 ## Boundary Conditions

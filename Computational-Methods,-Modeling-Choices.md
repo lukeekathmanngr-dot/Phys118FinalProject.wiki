@@ -30,7 +30,7 @@
 
 > We use a Godunov type finite-volume solver for strong shock capturing, exact conservation, and ease of use of mesh refinement techniques.
 
-## Code Package, Riemann Solver, Reconstruction, etc.
+## Code Package, Dedner Cleaning Implementation, Riemann Solver, etc.
 
 * We choose to use Athena++, a modern, Godunov type, finite volume astrophysical magnetohydrodynamic code with robust coordinate systems, mesh refinement, customization, etc. Note that Athena++ uses constrained transport to keep the magnetic field divergence free and does NOT have a built in implementation for divergence cleaning. Thus, we must implement a new scalar variable $\psi$ to the code and update it after every magnetic update using the previously described evolution equation. This can be simply done with little code modification by treating the update of $\psi$ as a source term as it does NOT need to be updated using Godunov fluxes/Riemann solvers. Essentially, we proceed with a finite volume update as normal and then use the new, updated, non-cleaned magnetic field values to update psi and consequently clean the magnetic field before the next timestep. We must also modify the induction equation since $\psi$ is coupled to it, as previously shown.
 

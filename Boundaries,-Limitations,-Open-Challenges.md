@@ -10,13 +10,20 @@ The heliosphere is a massive system spanning over hundreds to thousands of AU. B
 
 ## Scaling Challenges, Model Breakdown
 
-As previously discussed, one of the biggest challenges with global heliosphere simulations is dealing with the massive time and length scales of the heliosphere: hundreds of years, hundreds of AU. This makes retaining kinetic information extremely difficult and computationally expensive, though some models use a hybrid scheme near shocks or other interesting phenomena.
+As previously discussed, one of the biggest challenges with global heliosphere simulations is dealing with the massive time and length scales of the heliosphere: hundreds of years, hundreds of AU. These large scales require the used of ideal MHD. This makes retaining kinetic information extremely difficult and computationally expensive, though some models use a hybrid scheme near shocks or other interesting phenomena. This scaling challenge also forces the use of Dedner cleaning or a similar cleaning mechanism to control large divergence errors that arise specifically in MHD simulations. 
 
+The Dedner cleaning implementation used for the ideal MHD equations (updating after a finite volume update as a source term) is simple and effective. However, there is non-zero energy and momentum associated with the magnetic divergence waves created by the Dedner scheme. In our implementation, the GLM-MHD formulation, the energy and momentum MHD equations are unmodified. This technically makes the GLM-MHD system non-conservative because these quantities associated with the divergence waves are NOT accounted for self-consistently in the coupled energy and momentum equations. A slightly modified form of the GLM-MHD system, the EGLM-MHD (extended GLM-MHD) accounts for the energy and momentum in these waves self consistently by building the MHD conservation laws using the modified induction equation directly, leaving the modified hyperbolic system:
 
+<div style="text-align: center;">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/0d1bd13d-f819-46d2-98d9-8f38d96fb1f1" />
+   <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
+</div>
 
 ## Computational Cost
 
-Global heliosphere simulations tend to be very expensive, even when using a reduced ideal MHD model due to the system's extreme length and time scales. While the base simulation grid can be relatively coarse, very high resolution is desired near the inner radial boundary condition (ensure smooth spherical outflow in Cartesian coordinates) and near sharp gradients (high resolution shock capturing, turbulence, etc). Additionally, these simulations in Cartesian coordinates REQUIRE three dimensions to enforce proper spherically symmetric scaling ($\frac{1}{r^2} mass flux conservation, etc). This further restricts the CFL condition. The result is a massive amount of Riemann problems to be solved EVERY timestep, meaning large parallelization is essentially required for quality global heliosphere simulations.
+Global heliosphere simulations tend to be very expensive, even when using a reduced ideal MHD model due to the
+<img width="594" height="284" alt="Screenshot 2026-03-15 182352" src="https://github.com/user-attachments/assets/abad83c2-0bd0-4183-ae64-9ae3ff879d84" />
+ system's extreme length and time scales. While the base simulation grid can be relatively coarse, very high resolution is desired near the inner radial boundary condition (ensure smooth spherical outflow in Cartesian coordinates) and near sharp gradients (high resolution shock capturing, turbulence, etc). Additionally, these simulations in Cartesian coordinates REQUIRE three dimensions to enforce proper spherically symmetric scaling ($\frac{1}{r^2} mass flux conservation, etc). This further restricts the CFL condition. The result is a massive amount of Riemann problems to be solved EVERY timestep, meaning large parallelization is essentially required for quality global heliosphere simulations.
 
 The implementation of Dedner cleaning does not significantly effect computational time as it is updated at the end of a timestep as a source term, meaning it does NOT require expensive modifications to the Riemann solver or Godunov fluxes. This is accomplished by updating the MHD variables as normal and then using the newly uncleaned magnetic field values to update $\psi$ using forward Euler integration.
 

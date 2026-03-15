@@ -1,6 +1,6 @@
 ## Stability Limits
 
-In Godunov type finite volume schemes, the time step must be sufficiently small compared to the grid spacing. Since each cell interface solves its own, local, independent Riemann problem, Riemann solutions between neighboring faces must not interfere, 
+In Godunov type finite volume schemes, the time step must be sufficiently small compared to the grid spacing. Since each cell interface solves its own, local, independent Riemann problem, Riemann solutions between neighboring faces must not interfere 
 
 ## Resolution Constraints
 

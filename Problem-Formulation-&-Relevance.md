@@ -75,7 +75,7 @@ where D is a linear differential operator. This scalar field is essentially used
 
 This constrained form of the MHD equations allow for more physically accurate solutions when simulating the MHD simulations by damping (parabolic correction) and transporting (parabolic wave correction) divergence errors from the simulation domain.
 
-## Importance for Global Heliosphere Simulations
+## Dedner cleaning: Importance for Global Heliosphere Simulations
 
 One of the most fundamental goals of global heliosphere simulations is to track the interstellar magnetic field, starting at the sun, through the heliosphere and observe its interaction with the local interstellar magnetic field. Thus, it is extremely important magnetic fields are evolved in a physically consistent manner. 
 

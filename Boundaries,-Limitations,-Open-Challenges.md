@@ -19,6 +19,7 @@ The Dedner cleaning implementation used for the ideal MHD equations (updating af
    <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
 </div>
 
+However, if $\del \cdot B$
 ## Computational Cost
 
 Global heliosphere simulations tend to be very expensive, even when using a reduced ideal MHD model due to the system's extreme length and time scales. While the base simulation grid can be relatively coarse, very high resolution is desired near the inner radial boundary condition (ensure smooth spherical outflow in Cartesian coordinates) and near sharp gradients (high resolution shock capturing, turbulence, etc). Additionally, these simulations in Cartesian coordinates REQUIRE three dimensions to enforce proper spherically symmetric scaling ($\frac{1}{r^2} mass flux conservation, etc). This further restricts the CFL condition. The result is a massive amount of Riemann problems to be solved EVERY timestep, meaning large parallelization is essentially required for quality global heliosphere simulations.

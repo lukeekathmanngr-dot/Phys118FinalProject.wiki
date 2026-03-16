@@ -28,3 +28,5 @@ The initialized grid, which sets the radial solar wind boundary at 20 AU, a thre
 
 7. $C_p=1000$, $C_h=5$, t=100
 <img width="1000" alt="cp100ch5" src="https://github.com/user-attachments/assets/871b679b-f940-4916-8fa8-caf6f47f23d2" />
+
+## Discussion

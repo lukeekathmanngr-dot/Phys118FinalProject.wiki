@@ -52,13 +52,15 @@ The HLLD Riemann solver is often the most balanced and robust for MHD simulation
 
 > The first normalization choices made are $x_0=1AU=1.496e^{11}$ m, $v_0=\frac{x_0}{t_0}=52.483$ m/s, and $\rho_0=8.3681e^{-27}=5m_p$ kg/cm^3. The velocity normalization is from an estimation of the sound speed of the solar wind at 1AU, and the mass density normalization from the mass density of the solar wind at 1AU. The pressure and magnetic field normalizations are $P_0 = 2.3e^{-11}$ N/m^2 and $b_0 = 5.38e^{-9}$ T. These are derived from conditions the normalized pressure and magnetic field must satisfy to ensure the dimensionless form of the equations work, specifically $P_0 = \rho_0v_0^2$ and $b_0 = \sqrt{\mu_0P_0}$. 
 
-## Boundary Conditions, Input File
+## Boundary Conditions, Input File, Initial Conditions
 
 Spherical Boundary for catesian
 
 ISM, other boundaries, values are typical, found in input file
 
 2.5D requirement
+
+Initial Conditions
 
 ch/cp control
 

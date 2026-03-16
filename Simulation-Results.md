@@ -30,3 +30,6 @@ The initialized grid, which sets the radial solar wind boundary at 20 AU, a thre
 <img width="1000" alt="cp100ch5" src="https://github.com/user-attachments/assets/871b679b-f940-4916-8fa8-caf6f47f23d2" />
 
 ## Discussion
+The results of the magnetic field data for different cleaning parameters tell a very interesting story. When no cleaning is applied, we can see the magnetic field becomes unphysical very quickly and exhibits strong numerical artifacts, specifically right outside of the blend zone where divergence is first freely introduced into the field solver. This indicates that Dedner cleaning is ABSOLUTELY NECESSARY for our magnetized heliosphere simulations!
+
+With Dedner cleaning turned on, 5/6 of the configurations tested resulted in a much more physically accurate and stable magnetic field with little numerical artifacts. Interesting enough, the results from all 5 of these stable configurations have extremely similar magnetic field structure. This is most likely because while the hyperbolic and parabolic speeds and their associated timescales vary, they are still short compared to the large heliosphere/solar wind dynamical timescale.

@@ -7,6 +7,8 @@ In Godunov type finite volume schemes, the time step must be sufficiently small 
    <p style="margin-top: -1px;"><sub>https://www.ita.uni-heidelberg.de/~dullemond/lectures/num_fluid_2009/Chapter_6.pdf</sub></p>
 </div>
 
+This timestep constraint is typically expressed as $\delta t_{max} = $
+
 ## Resolution Constraints
 
 The heliosphere is a massive system spanning over hundreds to thousands of AU. Because of this, we are greatly limited in our resolution in order to keep computational time realistic. This limitation makes MHD essentially required for a simulation seeking to capture the extreme length and timescales of the heliosphere. However, adaptative and mesh refinement can help these resolution constraints by increasing the resolution in a region either set by the user (static) or in a region with a triggered refinement condition (adaptative, typically based on gradients). While these help resolve high resolution fluid phenomena, **we are unable to capture any kinetic effects because of the need to use a reduced ideal MHD model for computational efficiency**. Luckily, Dedner cleaning can be effect in MHD simulations without extremely fine resolution, meaning the resolution constraints affect the types of observable physics and not the utility of our cleaning mechanism

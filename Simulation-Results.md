@@ -20,7 +20,6 @@ Simulaton grid:
 
 3. $C_p=1$, $C_h=1$, t=100
 <img width="1000" alt="Cp1Ch1" src="https://github.com/user-attachments/assets/4c9652ff-10c9-4ce6-b95a-6e0b215a541e" />
-<img width="935" height="842" alt="SimGrid" src="https://github.com/user-attachments/assets/5a1676ef-7e5b-473c-81d8-b0200a698777" />
 
 4. $C_p=2$, $C_h=8$, t=100
 <img width="1000" alt="Cp2Ch8" src="https://github.com/user-attachments/assets/23952850-ca7d-4dcd-b103-cf8210f72207" />

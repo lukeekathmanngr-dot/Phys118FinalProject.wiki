@@ -54,9 +54,9 @@ The HLLD Riemann solver is often the most balanced and robust for MHD simulation
 
 ## Boundary Conditions, Input File, Initial Conditions
 
-Our problem has a unique boundary condition issue: how do we use a spherical boundary condition on a cartesian grid? 
+Our problem has a unique boundary condition issue: how do we set a spherical boundary condition on a cartesian grid? While Athena++ does not have a way to naturally achieve this using boundary conditions, it can be done by overwriting cell values every timestep. We define an inner radius, $r_{inner}=20$ AU, and set a thin, one cell thick radial layer just outside of this inner radius to solar wind values. Overwriting these values every timestep acts as an inflow/injection of solar wind at the inner radial boundary, effectively supplying a constant source of solar wind. We assume the solar wind at the inner boundary is spherically symmetric in density, velocity/momentum, and pressure. This agrees well with satellite observations, specifically with spherical mass flux conservation, and makes the computations and boundary handling much easier. The primitive fluid variables at the boundary are set to typical 1 AU values (from satellite data) and extrapolates them to 20AU using spherical symmetry/conservation. The solar wind magnetic field at the boundary is set to the Parker Spiral magnetic field as derived by Eugene Parker in his famous 1958 paper. **Since the magnetic field is only initially set at the inner boundary, a great test of the code and Dedner cleaning is to see how well it can maintain and propogate a Parker spiral field as the solver expands the solar wind outward from the inner boundary!**
 
-ISM, other boundaries, values are typical, found in input file
+The interstellar medium is injected into the simulation domain using a boundary condition on $x_{outer}$. The values set here are standard and taken from remote and satellite observations. The remaining boundary conditions on x, y, and z are set to outflow. This effectively simulates our problem as physically accurate as possible in the simulation domain by constantly injecting solar wind and interstellar medium while allowing plasma out of the simulation domain to freely expand away.
 
 2.5D requirement
 

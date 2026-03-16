@@ -54,7 +54,7 @@ The HLLD Riemann solver is often the most balanced and robust for MHD simulation
 
 ## Boundary Conditions, Input File, Initial Conditions
 
-Spherical Boundary for catesian
+Our problem has a unique boundary condition issue: how do we use a spherical boundary condition on a cartesian grid? 
 
 ISM, other boundaries, values are typical, found in input file
 

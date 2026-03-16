@@ -2,7 +2,11 @@
 
 ## Results
 
-We tested 7 different combinations of $C_p$ and $C_h$ to see their effects on the magnetic field evolution. **Note that due to the long time needed for the heliosphere to reach a steady state, we only simulate the initial expansion of the solar wind into the interstellar medium**. The dynamics of the Dedner cleaning and its effects on the magnetic field can still be seen during this initial expansion phase. For each configuration, we show a 2D slice in the X-Y (ecliptic) plane of the values of $C_p$ and $C_h$, the time of the output snapshot, the magnetic field magnitude, and the magnetic field divergence.
+We tested 7 different combinations of $C_p$ and $C_h$ to see their effects on the magnetic field evolution. **Note that due to the long time needed for the heliosphere to reach a steady state, we only simulate the initial expansion of the solar wind into the interstellar medium**. The dynamics of the Dedner cleaning and its effects on the magnetic field can still be seen during this initial expansion phase. For each configuration, we show a 2D slice in the X-Y (ecliptic) plane for each of the values of $C_p$ and $C_h$ with the time of the output snapshot and the magnetic field magnitude as an easily trackable Dedner cleaning. Note that in the ecliptic plane, the Parker spiral magnetic field can be expected to have a $/frac{1}{r^2}$ radial dependence in the ecliptic plane.
+
+The initialized grid, which sets the radial solar wind boundary at 20 AU, a three cell thick blending layer to smooth initial gradients, and the rest interstellar medium conditions, looks like the following for reference:
+
+
 
 1. $C_p=0$, $C_h=0$, t=10
 2. $C_p=0$, $C_h=0$, t=10

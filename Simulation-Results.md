@@ -2,4 +2,4 @@
 
 ## Results
 
-We tested 7 different combinations of $C_p$ and $C_h$ to see their effects on the magnetic field evolution. **Note that due to the long time needed for the heliosphere to reach a steady state, we only simulate the initial expansion of the solar wind into the interstellar medium. The dynamics of the Dedner cleaning and its effects on the magnetic field can still be seen during this initial expansion phase. For each configuration, we show a 2D slice in the X-Y plane of the values of $C_p$ and $C_h$, the time of the output snapshot
+We tested 7 different combinations of $C_p$ and $C_h$ to see their effects on the magnetic field evolution. **Note that due to the long time needed for the heliosphere to reach a steady state, we only simulate the initial expansion of the solar wind into the interstellar medium. The dynamics of the Dedner cleaning and its effects on the magnetic field can still be seen during this initial expansion phase. For each configuration, we show a 2D slice in the X-Y (ecliptic) plane of the values of $C_p$ and $C_h$, the time of the output snapshot

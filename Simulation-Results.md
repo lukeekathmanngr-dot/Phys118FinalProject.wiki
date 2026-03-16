@@ -6,7 +6,7 @@ We tested 7 different combinations of $C_p$ and $C_h$ to see their effects on th
 
 The initialized grid, which sets the radial solar wind boundary at 20 AU, a three cell thick blending layer to smooth initial gradients, and the rest interstellar medium conditions, looks like the following for reference:
 
-<img width="992" height="836" alt="BInitial" src="https://github.com/user-attachments/assets/72097c16-c60e-4733-8c25-a0c23408a5d6" />
+<img width="1000" alt="BInitial" src="https://github.com/user-attachments/assets/72097c16-c60e-4733-8c25-a0c23408a5d6" />
 
 1. $C_p=0$, $C_h=0$, t=10 (no cleaning)
 <img width="1000" alt="NoClean" src="https://github.com/user-attachments/assets/84fe3046-ade5-4eeb-b093-9bcbce45d2d9" />

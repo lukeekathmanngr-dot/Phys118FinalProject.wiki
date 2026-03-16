@@ -1,10 +1,10 @@
 ## Stability Limits
 
-In Godunov type finite volume schemes, the time step must be sufficiently small compared to the grid spacing. Since each cell interface solves its own, local, independent Riemann problem, the Riemann solver only has access to the two solution values at the interface. If you allow the 
+In Godunov type finite volume schemes, the time step must be sufficiently small compared to the grid spacing. Let's say we are located at cell i on a 1D finite volume mesh. To update the solution, we need the solution the the local Riemann problem at faces i+1/2 and i-1/2. Since each cell interface solves its own, local, independent Riemann problem, the Riemann solver only has access to the two solution values at the interface. The "effective domain" of this subproblem  
 
 <div style="text-align: center;">
 <img width="603" height="170" alt="Screenshot 2026-03-15 201304" src="https://github.com/user-attachments/assets/8c984bf9-69bb-4992-9973-d37de52b6a8d" />
-   <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
+   <p style="margin-top: -1px;"><sub>https://www.ita.uni-heidelberg.de/~dullemond/lectures/num_fluid_2009/Chapter_6.pdf</sub></p>
 </div>
 
 ## Resolution Constraints

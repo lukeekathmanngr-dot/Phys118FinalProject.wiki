@@ -54,3 +54,11 @@ The HLLD Riemann solver is often the most balanced and robust for MHD simulation
 
 ## Boundary Conditions, Input File
 
+Spherical Boundary for catesian
+
+ISM, other boundaries, values are typical, found in input file
+
+2.5D requirement
+
+ch/cp control
+

@@ -7,7 +7,7 @@ In Godunov type finite volume schemes, the time step must be sufficiently small 
    <p style="margin-top: -1px;"><sub>https://www.ita.uni-heidelberg.de/~dullemond/lectures/num_fluid_2009/Chapter_6.pdf</sub></p>
 </div>
 
-This timestep constraint is typically expressed as $\delta t_{max} = $
+This timestep constraint is typically expressed as $\Delta t_{max} \leq C \frac{\Delta x}{|v| + \lambda_{max}}$
 
 ## Resolution Constraints
 

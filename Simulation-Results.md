@@ -11,14 +11,20 @@ The initialized grid, which sets the radial solar wind boundary at 20 AU, a thre
 1. $C_p=0$, $C_h=0$, t=10 (no cleaning)
 <img width="1000" alt="NoClean" src="https://github.com/user-attachments/assets/84fe3046-ade5-4eeb-b093-9bcbce45d2d9" />
 
-2. $C_p=1$, $C_h=1$, t=100
+2. $C_p=8$, $C_h=1$, t=50
+<img width="1000" alt="Cp8Ch1" src="https://github.com/user-attachments/assets/ec9be290-b44e-47e5-9768-da42486f078d" />
+
+3. $C_p=1$, $C_h=1$, t=100
 <img width="1000" alt="Cp1Ch1" src="https://github.com/user-attachments/assets/4c9652ff-10c9-4ce6-b95a-6e0b215a541e" />
 
-3. $C_p=0$, $C_h=0$, t=100
-4. $C_p=0$, $C_h=0$, t=100
-5. $C_p=0$, $C_h=0$, t=100
-6. $C_p=0$, $C_h=0$, t=100
-7. $C_p=0$, $C_h=0$, t=100
+4. $C_p=2$, $C_h=8$, t=100
+<img width="1000" alt="Cp2Ch8" src="https://github.com/user-attachments/assets/23952850-ca7d-4dcd-b103-cf8210f72207" />
 
+5. $C_p=8$, $C_h=5$, t=100
+<img width="1000" alt="Cp8Ch5" src="https://github.com/user-attachments/assets/7ea6c08f-2086-4935-96d1-0edcb4c29462" />
 
+6. $C_p=10$, $C_h=7$, t=100
+<img width="1000" alt="cp10ch7" src="https://github.com/user-attachments/assets/6c1fcee5-d960-4003-b62e-675711fb8708" />
 
+7. $C_p=1000$, $C_h=5$, t=100
+<img width="1000" alt="cp100ch5" src="https://github.com/user-attachments/assets/871b679b-f940-4916-8fa8-caf6f47f23d2" />

@@ -1,6 +1,11 @@
 ## Stability Limits
 
-In Godunov type finite volume schemes, the time step must be sufficiently small compared to the grid spacing. Since each cell interface solves its own, local, independent Riemann problem, Riemann solutions between neighboring faces must not interfere 
+In Godunov type finite volume schemes, the time step must be sufficiently small compared to the grid spacing. Since each cell interface solves its own, local, independent Riemann problem, the Riemann solver only has access to the two solution values at the interface. If you allow the 
+
+<div style="text-align: center;">
+  <img width="594" height="284" alt="Screenshot 2026-03-15 182352" src="https://github.com/user-attachments/assets/abad83c2-0bd0-4183-ae64-9ae3ff879d84" />
+   <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
+</div>
 
 ## Resolution Constraints
 
@@ -19,9 +24,9 @@ The Dedner cleaning implementation used for the ideal MHD equations (updating af
    <p style="margin-top: -1px;"><sub>https://www.sciencedirect.com/science/article/pii/S002199910196961X</sub></p>
 </div>
 
-However, if $\nabla \cdot B$ and $\nabla \psi$ are assumed to be small, these additional source terms can be considered unimportant. Thus, while the EGLM-MHD system of equations is fully conservative and more accurate, its contributions over the GLM-MHD formulation are often negligible in astrophysical simulations. While implementing the EGLM-MHD system in Athena++ for our system could be worthwhile, it is likely better to keep the GLM-MHD formulation for its speed and ease of implementation.
+However, if $\nabla \cdot B$ and $\nabla \psi$ are assumed to be small, these additional source terms can be considered unimportant. Thus, while the EGLM-MHD system of equations is fully conservative and more accurate, its contributions over the GLM-MHD formulation in global heliosphere simulations is typically deemed unimportant. However, implementing the EGLM-MHD system in Athena++ for our system could be worthwhile as it is more physically accurate and does not require much more effort. 
 
-> The large time and length scales needed in global heliosphere simulations result in a major scaling challenge, requiring small scale kinetic information to lost. As previously noticed, this forces the use of MHD. When implementing the GLM-MHD Dedner cleaning as an operator split source term evaluated at the end of a finite volume timestep, the system is technically no longer conservative as the momentum and energy associated with magnetic divergence waves are not accounted for in the momentum energy equations. However, their contribution is typically not important or worthwhile enough to use the more complicated EGLM-MHD formulation.
+> The large time and length scales needed in global heliosphere simulations result in a major scaling challenge, requiring small scale kinetic information to lost. As previously noticed, this forces the use of MHD. When implementing the GLM-MHD Dedner cleaning, the system is technically no longer conservative as the momentum and energy associated with magnetic divergence waves are not accounted for in the momentum energy equations. However, their contribution is typically deemed unimportant in global heliosphere simulations, but could result in greater physical accuracy, specifically regarding the energy equation!
 
 ## Computational Cost
 
@@ -29,4 +34,4 @@ Global heliosphere simulations tend to be very expensive, even when using a redu
 
 The implementation of Dedner cleaning does not significantly effect computational time as it is updated at the end of a timestep as an operator source term, meaning it does NOT require expensive modifications to the Riemann solver or Godunov fluxes. This is accomplished by updating the MHD variables as normal and then using the newly uncleaned magnetic field values to update $\psi$ using forward Euler integration.
 
-> While global heliosphere simulations are generally very expensive and require solving many Riemann problems every timestep, the Dedner cleaning method implemented is inexpensive and simple compared to the finite volume update needed for the MHD variables.
+> While global heliosphere simulations are generally very expensive and require solving many Riemann problems every timestep, the operator split Dedner cleaning method implemented is inexpensive and simple compared to the finite volume update needed for the MHD variables.

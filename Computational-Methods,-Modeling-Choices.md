@@ -20,7 +20,7 @@
 
 ## Coordinate System
 
-* Due to spherical symmetry in the problem, specifically with spherical mass flux conservation, spherical coordinates seems like the natural option. However, in 3D simulations, spherical coordinate systems have a "singularity" axis near $\theta=0,\pi$ where volume and cells are not well defined ($dV=r^2 sin\theta d\theta d\phi dr$ approaches 0). Thus, we choose to use a cartesian coordinate system to avoid any complications with the singularity axis. Cartesian meshes are also easier to setup and more uniform.
+* Due to spherical symmetry in the problem, specifically with spherical mass flux conservation, spherical coordinates seems like the natural option. However, in 3D simulations, spherical coordinate systems have a "singularity" axis near $\theta=0,\pi$ where volume and cells are not well defined ($dV=r^2 sin\theta d\theta d\phi dr$ approaches 0). Thus, we choose to use a cartesian coordinate system to avoid any complications with the singularity axis. Cartesian meshes are also easier to setup and more uniform. The X-Y coordinates define the ecliptic plane, and Z the vertical axis.
 
 > We use a cartesian coordinate system over a spherical coordinate system due to its ease of implementation and to avoid the spherical singularity axis.
 

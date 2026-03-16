@@ -1,13 +1,13 @@
 ## Stability Limits
 
-In Godunov type finite volume schemes, the time step must be sufficiently small compared to the grid spacing. Let's say we are located at cell i on a 1D finite volume mesh. To update the solution at cell i, we need the solution the the local Riemann problem at faces i+1/2 and i-1/2, whose reconstructed states/fluxes depend on cells i-1, i, and i+1. Since each cell interface solves its own, local, independent Riemann problem, the Riemann solver only has access to the two reconstructed values at the interface. Thus, the "effective domain" of this subproblem is one cell to the left and right 
+In Godunov type finite volume schemes, the time step must be sufficiently small compared to the grid spacing. Since each cell interface solves its own, local, independent Riemann problem, it only "sees" information from the adjacent two cells. This means the resulting Riemann solution and its waves/characteristics should stay local to the adjacent cells during the timestep because the local Riemann problem is only defined within this local domain. If we tried to push the information from the local Riemann problem into other cells, this is physically inconsistent because our Riemann problem was not fed information about these other cells, creating instabilities. This can be visualized using the graphic below.
 
 <div style="text-align: center;">
 <img width="603" height="170" alt="Screenshot 2026-03-15 201304" src="https://github.com/user-attachments/assets/8c984bf9-69bb-4992-9973-d37de52b6a8d" />
    <p style="margin-top: -1px;"><sub>https://www.ita.uni-heidelberg.de/~dullemond/lectures/num_fluid_2009/Chapter_6.pdf</sub></p>
 </div>
 
-This timestep constraint is typically expressed as $\Delta t_{max} \leq C \frac{\Delta x}{|v| + \lambda_{max}}$
+This timestep constraint is typically expressed as $\Delta t_{max} \leq C \frac{\Delta x}{|v| + \lambda_{max}}$, where C is the CFL number, $\Delta x$ the smallest grid spacing, v is the fluid velocity, and \lambda_{max} the fastest wave speed on the simulation domain. What this means is that the timestep is restricted to the time it takes for the fastest wave to move ONE grid cell to the left/right, ensuring information from characteristics of local Riemann problems only affect the local domain in which the information was fed from.
 
 ## Resolution Constraints
 

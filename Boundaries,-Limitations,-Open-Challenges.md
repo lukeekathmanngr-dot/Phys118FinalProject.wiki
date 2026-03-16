@@ -7,7 +7,7 @@ In Godunov type finite volume schemes, the time step must be sufficiently small 
    <p style="margin-top: -1px;"><sub>https://www.ita.uni-heidelberg.de/~dullemond/lectures/num_fluid_2009/Chapter_6.pdf</sub></p>
 </div>
 
-This timestep constraint is typically expressed as $\Delta t_{max} \leq C \frac{\Delta x}{|v| + \lambda_{max}}$, where C is the CFL number, $\Delta x$ the smallest grid spacing, v is the fluid velocity, and \lambda_{max} the fastest wave speed on the simulation domain. What this means is that the timestep is restricted to the time it takes for the fastest wave to move ONE grid cell to the left/right, ensuring information from characteristics of local Riemann problems only affect the local domain in which the information was fed from.
+This timestep constraint is typically expressed as $\Delta t_{max} \leq C \frac{\Delta x}{|v| + \lambda_{max}}$, where C is the CFL number, $\Delta x$ the smallest grid spacing, v is the fluid velocity, and \lambda_{max} the fastest wave speed on the simulation domain. What this means is that the timestep is restricted to the time it takes for the fastest wave to move ONE grid cell to the left/right, ensuring information from characteristics of local Riemann problems only affect the local domain in which the information was fed from. The CFL can further restrict this in 3D, requiring C to be at least 0.5!
 
 ## Resolution Constraints
 

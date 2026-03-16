@@ -8,6 +8,9 @@ The initialized grid, which sets the radial solar wind boundary at 20 AU, a thre
 
 <img width="1000" alt="BInitial" src="https://github.com/user-attachments/assets/72097c16-c60e-4733-8c25-a0c23408a5d6" />
 
+Simulaton grid: 
+
+
 1. $C_p=0$, $C_h=0$, t=10 (no cleaning)
 <img width="1000" alt="NoClean" src="https://github.com/user-attachments/assets/84fe3046-ade5-4eeb-b093-9bcbce45d2d9" />
 
@@ -16,6 +19,7 @@ The initialized grid, which sets the radial solar wind boundary at 20 AU, a thre
 
 3. $C_p=1$, $C_h=1$, t=100
 <img width="1000" alt="Cp1Ch1" src="https://github.com/user-attachments/assets/4c9652ff-10c9-4ce6-b95a-6e0b215a541e" />
+<img width="935" height="842" alt="SimGrid" src="https://github.com/user-attachments/assets/5a1676ef-7e5b-473c-81d8-b0200a698777" />
 
 4. $C_p=2$, $C_h=8$, t=100
 <img width="1000" alt="Cp2Ch8" src="https://github.com/user-attachments/assets/23952850-ca7d-4dcd-b103-cf8210f72207" />
